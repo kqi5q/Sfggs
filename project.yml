@@ -1,0 +1,22 @@
+name: SaveGarage
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  SaveGarage:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Save Garage
+        UILaunchScreen: {}
+        NSLocalNetworkUsageDescription: Connect to your Save Garage computer on your home network.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoadsInWebContent: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.savegarage.companion
+        CODE_SIGNING_ALLOWED: NO
+        TARGETED_DEVICE_FAMILY: '1,2'
